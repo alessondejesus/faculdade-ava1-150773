@@ -12,9 +12,8 @@ app.use(cors({
 
 app.get('/saudacao', (req, res) => {
   const name = req.query.name;
-  console.log(name);
 
-  res.json(`Olá, ${name}! Bem-vindo à aplicação Node.js com Express.`);
+  res.json(`Olá, ${name}! Bem-vindo à aplicação Node.js com Express. Hoje é dia ${new Date().toLocaleDateString()}`);
 });
 
 app.listen(3000, () => {
